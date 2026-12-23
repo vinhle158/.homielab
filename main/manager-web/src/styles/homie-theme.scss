@@ -1,0 +1,282 @@
+/* Homie Lab Design System Overrides for manager-web */
+:root {
+  --homie-bg: #faf8f5;
+  --homie-bg-soft: #f8f9fa;
+  --homie-surface: #ffffff;
+  --homie-border: #e6e1d8;
+  --homie-border-subtle: #eaecef;
+  --homie-ink: #1e242b;
+  --homie-ink-muted: #5c6470;
+  --homie-accent: #ff6b1a;
+  --homie-accent-hover: #e85c0e;
+  --homie-accent-soft: rgba(255, 107, 26, 0.1);
+  --homie-shadow-card: 0 20px 45px -15px rgba(30, 36, 43, 0.06);
+  --homie-shadow-accent: 0 12px 26px -8px rgba(255, 107, 26, 0.28);
+  --homie-font-sans: 'Be Vietnam Pro', 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --homie-font-display: 'Plus Jakarta Sans', 'Be Vietnam Pro', sans-serif;
+  --homie-font-serif: 'Newsreader', Georgia, serif;
+}
+
+html,
+body {
+  background-color: var(--homie-bg) !important;
+  color: var(--homie-ink) !important;
+  font-family: var(--homie-font-sans) !important;
+  -webkit-font-smoothing: antialiased;
+}
+
+#app {
+  font-family: var(--homie-font-sans) !important;
+  color: var(--homie-ink) !important;
+  background-color: var(--homie-bg);
+  min-height: 100vh;
+}
+
+/* Global page canvas */
+.welcome {
+  background: var(--homie-bg) !important;
+  color: var(--homie-ink);
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-thumb {
+  background: #dcd5ca;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #bfb5a6;
+}
+::-webkit-scrollbar-track {
+  background: var(--homie-bg);
+}
+
+/* Primary Buttons */
+.el-button--primary {
+  background-color: var(--homie-accent) !important;
+  border-color: var(--homie-accent) !important;
+  color: #ffffff !important;
+  border-radius: 10px;
+  font-weight: 600;
+  transition: all 0.2s ease;
+}
+
+.el-button--primary:hover,
+.el-button--primary:focus {
+  background-color: var(--homie-accent-hover) !important;
+  border-color: var(--homie-accent-hover) !important;
+  box-shadow: var(--homie-shadow-accent);
+}
+
+.el-button--primary.is-plain {
+  background-color: var(--homie-accent-soft) !important;
+  border-color: rgba(255, 107, 26, 0.3) !important;
+  color: var(--homie-accent) !important;
+}
+
+.el-button--primary.is-plain:hover {
+  background-color: var(--homie-accent) !important;
+  border-color: var(--homie-accent) !important;
+  color: #ffffff !important;
+}
+
+.el-button--default {
+  background-color: var(--homie-surface);
+  border-color: var(--homie-border);
+  color: var(--homie-ink);
+  border-radius: 10px;
+}
+
+.el-button--default:hover,
+.el-button--default:focus {
+  border-color: var(--homie-accent) !important;
+  color: var(--homie-accent) !important;
+  background-color: rgba(255, 107, 26, 0.04) !important;
+}
+
+.el-button--text {
+  color: var(--homie-accent) !important;
+}
+
+.el-button--text:hover {
+  color: var(--homie-accent-hover) !important;
+}
+
+/* Inputs & Selects */
+.el-input__inner,
+.el-textarea__inner {
+  border-color: var(--homie-border);
+  border-radius: 10px;
+  color: var(--homie-ink);
+  font-family: var(--homie-font-sans);
+}
+
+.el-input__inner:focus,
+.el-textarea__inner:focus,
+.el-select .el-input.is-focus .el-input__inner {
+  border-color: var(--homie-accent) !important;
+}
+
+/* Switch, Checkbox, Radio */
+.el-switch.is-checked .el-switch__core {
+  background-color: var(--homie-accent) !important;
+  border-color: var(--homie-accent) !important;
+}
+
+.el-checkbox__input.is-checked .el-checkbox__inner,
+.el-checkbox__input.is-indeterminate .el-checkbox__inner,
+.el-radio__input.is-checked .el-radio__inner {
+  background-color: var(--homie-accent) !important;
+  border-color: var(--homie-accent) !important;
+}
+
+.el-checkbox__input.is-checked + .el-checkbox__label,
+.el-radio__input.is-checked + .el-radio__label {
+  color: var(--homie-accent) !important;
+}
+
+/* Tabs */
+.el-tabs__item {
+  color: var(--homie-ink-muted);
+  font-weight: 500;
+}
+
+.el-tabs__item.is-active,
+.el-tabs__item:hover {
+  color: var(--homie-accent) !important;
+}
+
+.el-tabs__active-bar {
+  background-color: var(--homie-accent) !important;
+}
+
+/* Pagination */
+.el-pagination.is-background .el-pager li:not(.disabled).active {
+  background-color: var(--homie-accent) !important;
+  color: #ffffff !important;
+}
+
+.el-pagination.is-background .el-pager li:not(.disabled):hover {
+  color: var(--homie-accent) !important;
+}
+
+/* Cards & Tables */
+.el-card {
+  background-color: var(--homie-surface);
+  border: 1px solid var(--homie-border);
+  border-radius: 16px;
+  box-shadow: var(--homie-shadow-card) !important;
+}
+
+.el-table {
+  color: var(--homie-ink);
+  border-radius: 12px;
+}
+
+.el-table th.el-table__cell {
+  background-color: var(--homie-bg) !important;
+  color: var(--homie-ink) !important;
+  font-weight: 600;
+  border-bottom: 1px solid var(--homie-border) !important;
+}
+
+.el-table td.el-table__cell {
+  border-bottom: 1px solid var(--homie-border-subtle) !important;
+}
+
+/* Dialogs */
+.el-dialog {
+  border-radius: 20px !important;
+  border: 1px solid var(--homie-border);
+  box-shadow: 0 25px 50px -12px rgba(30, 36, 43, 0.18) !important;
+  overflow: hidden;
+}
+
+.el-dialog__header {
+  background: var(--homie-bg) !important;
+  border-bottom: 1px solid var(--homie-border);
+  padding: 18px 24px !important;
+}
+
+.el-dialog__title {
+  font-family: var(--homie-font-display);
+  font-weight: 700;
+  color: var(--homie-ink) !important;
+}
+
+/* Dropdowns */
+.el-dropdown-menu {
+  border: 1px solid var(--homie-border) !important;
+  border-radius: 12px !important;
+  box-shadow: var(--homie-shadow-card) !important;
+}
+
+.el-dropdown-menu__item:hover,
+.el-dropdown-menu__item:focus {
+  background-color: var(--homie-accent-soft) !important;
+  color: var(--homie-accent) !important;
+}
+
+/* Device cards override */
+.device-item {
+  background: var(--homie-surface) !important;
+  border: 1px solid var(--homie-border) !important;
+  border-radius: 18px !important;
+  box-shadow: var(--homie-shadow-card) !important;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+}
+
+.device-item:hover {
+  transform: translateY(-2px);
+  border-color: rgba(255, 107, 26, 0.45) !important;
+  box-shadow: 0 24px 48px -16px rgba(30, 36, 43, 0.1) !important;
+}
+
+/* Homie Lab Brand Mark */
+.homie-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+.homie-brand-mark {
+  width: 38px;
+  height: 38px;
+  border-radius: 11px;
+  background: linear-gradient(135deg, #ff6b1a 0%, #e85c0e 100%);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: #ffffff;
+  box-shadow: 0 8px 18px -6px rgba(255, 107, 26, 0.45);
+  flex-shrink: 0;
+}
+
+.homie-brand-text {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  line-height: 1.1;
+}
+
+.homie-brand-name {
+  font-family: var(--homie-font-display);
+  font-weight: 700;
+  font-size: 17px;
+  letter-spacing: -0.02em;
+  color: var(--homie-ink);
+}
+
+.homie-brand-sub {
+  font-family: var(--homie-font-sans);
+  font-size: 10px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--homie-accent);
+}
